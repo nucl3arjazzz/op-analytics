@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T08:27:50+00:00",
+ "generatedAt": "2026-11-30T13:43:22+00:00",
  "baseUrl": "https://op.wmgroup.com.ua",
  "projectId": null,
  "timeLookbackDays": 90,
@@ -1008,7 +1008,7 @@
    "startDate": "2026-03-04",
    "dueDate": "2026-11-20",
    "estimatedHours": null,
-   "spentHours": 800.0,
+   "spentHours": 808.0,
    "percentDone": null
   },
   {
@@ -5924,7 +5924,7 @@
    "project": "25_GIOC_UE_LIB",
    "parentId": null,
    "createdAt": "2026-06-04T16:01:39.995Z",
-   "updatedAt": "2026-11-25T10:02:52.427Z",
+   "updatedAt": "2026-11-30T11:56:13.079Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
@@ -16695,7 +16695,7 @@
    "id": 3920,
    "subject": " Розробка підсистеми «Довідник джерел» (content_source)",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -16704,11 +16704,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 1242,
    "createdAt": "2026-08-28T07:11:14.594Z",
-   "updatedAt": "2026-11-26T11:43:25.146Z",
+   "updatedAt": "2026-11-30T09:38:09.423Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 85.0,
+   "spentHours": 93.0,
    "percentDone": null
   },
   {
@@ -17188,7 +17188,7 @@
    "startDate": "2026-08-14",
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 47.0,
+   "spentHours": 52.0,
    "percentDone": null
   },
   {
@@ -24744,7 +24744,7 @@
    "project": "25_GIOC_UE_LIB",
    "parentId": 4341,
    "createdAt": "2026-11-07T17:30:31.303Z",
-   "updatedAt": "2026-11-23T11:03:19.384Z",
+   "updatedAt": "2026-11-30T11:56:13.238Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
@@ -25644,11 +25644,11 @@
    "project": "OBIRULIN",
    "parentId": null,
    "createdAt": "2026-11-09T11:30:16.259Z",
-   "updatedAt": "2026-11-27T14:27:09.172Z",
+   "updatedAt": "2026-11-30T10:16:44.393Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 5.5,
+   "spentHours": 6.0,
    "percentDone": null
   },
   {
@@ -25875,7 +25875,7 @@
    "id": 5063,
    "subject": "Відновити регулярне поповнення БЗ з WKS: вебконтент не оновлюється з 14.09.2026",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -25884,7 +25884,7 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4538,
    "createdAt": "2026-11-10T20:10:24.621Z",
-   "updatedAt": "2026-11-26T11:37:53.915Z",
+   "updatedAt": "2026-11-30T09:36:00.752Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 8.0,
@@ -27475,7 +27475,7 @@
    "id": 5194,
    "subject": "Розробка концепції забезпечення актуальності бази знань інфобота",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Vadim Puz",
@@ -27484,7 +27484,7 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": null,
    "createdAt": "2026-11-23T12:40:49.380Z",
-   "updatedAt": "2026-11-23T12:41:25.851Z",
+   "updatedAt": "2026-11-30T10:15:27.138Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
@@ -44001,6 +44001,13 @@
    "to": "In progress"
   },
   {
+   "wpId": 3920,
+   "at": "2026-11-30T09:38:09.423Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 3921,
    "at": "2026-08-28T07:13:32.849Z",
    "user": "Oleksandr Birulin",
@@ -50462,6 +50469,13 @@
    "to": "In progress"
   },
   {
+   "wpId": 5063,
+   "at": "2026-11-30T09:36:00.752Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 5064,
    "at": "2026-11-10T20:10:25.061Z",
    "user": "Anton Gorobets",
@@ -51470,6 +51484,13 @@
    "to": "In progress"
   },
   {
+   "wpId": 5194,
+   "at": "2026-11-30T10:15:27.138Z",
+   "user": "Anton Gorobets",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 5195,
    "at": "2026-11-23T13:27:52.470Z",
    "user": "Valerii Haivoronskyi",
@@ -51690,6 +51711,33 @@
   "Subject set to ???Перевірити та доробити журнал API-викликів ЗІС (дата, тип запиту, статус)???"
  ],
  "timeEntries": [
+  {
+   "id": 2197,
+   "wpId": 3944,
+   "user": "Valerii Haivoronskyi",
+   "spentOn": "2026-11-30",
+   "hours": 5.0,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2196,
+   "wpId": 4815,
+   "user": "Oleksandr Birulin",
+   "spentOn": "2026-11-30",
+   "hours": 0.5,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2193,
+   "wpId": 3920,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-11-30",
+   "hours": 8.0,
+   "activity": null,
+   "comment": null
+  },
   {
    "id": 2189,
    "wpId": 4794,
