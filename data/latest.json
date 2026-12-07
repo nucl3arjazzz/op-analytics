@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:28:48+00:00",
+ "generatedAt": "2026-12-07T13:28:21+00:00",
  "baseUrl": "https://op.wmgroup.com.ua",
  "projectId": null,
  "timeLookbackDays": 90,
@@ -20044,7 +20044,7 @@
    "project": "25_GIOC_UE_LIB",
    "parentId": null,
    "createdAt": "2026-10-13T09:41:37.275Z",
-   "updatedAt": "2026-11-27T06:26:32.544Z",
+   "updatedAt": "2026-12-07T09:12:29.231Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
@@ -21124,11 +21124,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4699,
    "createdAt": "2026-10-30T09:37:02.186Z",
-   "updatedAt": "2026-12-04T15:04:02.008Z",
+   "updatedAt": "2026-12-07T09:59:48.562Z",
    "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "dueDate": "2026-12-09",
    "estimatedHours": null,
-   "spentHours": 19.0,
+   "spentHours": 65.0,
    "percentDone": null
   },
   {
@@ -21148,7 +21148,7 @@
    "startDate": "2026-10-27",
    "dueDate": "2026-12-07",
    "estimatedHours": null,
-   "spentHours": 10.0,
+   "spentHours": 26.0,
    "percentDone": null
   },
   {
@@ -21175,7 +21175,7 @@
    "id": 4540,
    "subject": "Реалізувати обхід вебресурсу з переходом між сторінками та обмеженням глибини",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -21184,11 +21184,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4538,
    "createdAt": "2026-10-30T09:37:03.030Z",
-   "updatedAt": "2026-12-03T19:04:34.622Z",
-   "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "updatedAt": "2026-12-07T10:10:14.573Z",
+   "startDate": null,
+   "dueDate": null,
    "estimatedHours": 16.0,
-   "spentHours": 0.0,
+   "spentHours": 8.0,
    "percentDone": 0
   },
   {
@@ -21215,7 +21215,7 @@
    "id": 4542,
    "subject": "Реалізувати фонове виконання циклів збору через чергу Redis",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -21224,11 +21224,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4538,
    "createdAt": "2026-10-30T09:37:03.689Z",
-   "updatedAt": "2026-12-03T19:04:35.689Z",
-   "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "updatedAt": "2026-12-07T10:10:06.885Z",
+   "startDate": null,
+   "dueDate": null,
    "estimatedHours": 12.0,
-   "spentHours": 0.0,
+   "spentHours": 8.0,
    "percentDone": 0
   },
   {
@@ -21308,7 +21308,7 @@
    "startDate": "2026-10-27",
    "dueDate": "2026-12-07",
    "estimatedHours": null,
-   "spentHours": 0.0,
+   "spentHours": 14.0,
    "percentDone": null
   },
   {
@@ -21375,7 +21375,7 @@
    "id": 4550,
    "subject": "Реалізувати журналювання результатів циклів збору у форматі JSON",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -21384,11 +21384,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4546,
    "createdAt": "2026-10-30T09:37:06.988Z",
-   "updatedAt": "2026-12-03T19:04:37.257Z",
-   "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "updatedAt": "2026-12-07T10:09:52.120Z",
+   "startDate": null,
+   "dueDate": null,
    "estimatedHours": 8.0,
-   "spentHours": 0.0,
+   "spentHours": 8.0,
    "percentDone": 0
   },
   {
@@ -21704,11 +21704,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4537,
    "createdAt": "2026-10-30T09:37:13.599Z",
-   "updatedAt": "2026-12-03T19:04:37.781Z",
+   "updatedAt": "2026-12-07T09:59:48.546Z",
    "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "dueDate": "2026-12-09",
    "estimatedHours": null,
-   "spentHours": 0.0,
+   "spentHours": 8.0,
    "percentDone": null
   },
   {
@@ -21755,26 +21755,6 @@
    "id": 4569,
    "subject": "Реалізувати API ручного запуску та статусу циклу збору",
    "type": "Task",
-   "status": "To Do",
-   "isClosed": false,
-   "priority": "Normal",
-   "assignee": "Mykhailo Hurin",
-   "author": "Anton Gorobets",
-   "version": null,
-   "project": "25_GIOC_INFO_BOT",
-   "parentId": 4566,
-   "createdAt": "2026-10-30T09:37:14.844Z",
-   "updatedAt": "2026-11-11T14:59:19.692Z",
-   "startDate": null,
-   "dueDate": null,
-   "estimatedHours": 8.0,
-   "spentHours": 0.0,
-   "percentDone": 0
-  },
-  {
-   "id": 4570,
-   "subject": "Реалізувати API журналу запусків зі статистикою та помилками",
-   "type": "Task",
    "status": "In progress",
    "isClosed": false,
    "priority": "Normal",
@@ -21783,12 +21763,32 @@
    "version": null,
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4566,
-   "createdAt": "2026-10-30T09:37:15.244Z",
-   "updatedAt": "2026-12-03T19:07:34.462Z",
-   "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "createdAt": "2026-10-30T09:37:14.844Z",
+   "updatedAt": "2026-12-07T09:59:48.486Z",
+   "startDate": "2026-12-08",
+   "dueDate": "2026-12-09",
    "estimatedHours": 8.0,
    "spentHours": 0.0,
+   "percentDone": 0
+  },
+  {
+   "id": 4570,
+   "subject": "Реалізувати API журналу запусків зі статистикою та помилками",
+   "type": "Task",
+   "status": "Ready for test",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Mykhailo Hurin",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_INFO_BOT",
+   "parentId": 4566,
+   "createdAt": "2026-10-30T09:37:15.244Z",
+   "updatedAt": "2026-12-07T10:10:49.453Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": 8.0,
+   "spentHours": 8.0,
    "percentDone": 0
   },
   {
@@ -21944,11 +21944,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4699,
    "createdAt": "2026-10-30T09:37:17.934Z",
-   "updatedAt": "2026-12-04T16:38:20.672Z",
+   "updatedAt": "2026-12-07T12:39:06.361Z",
    "startDate": "2026-11-30",
    "dueDate": "2026-12-04",
    "estimatedHours": null,
-   "spentHours": 202.0,
+   "spentHours": 210.0,
    "percentDone": null
   },
   {
@@ -21975,7 +21975,7 @@
    "id": 4580,
    "subject": "Провести порівняльне тестування застосованої моделі з референсною LLaMA 3.1 8B Instruct за власною методикою",
    "type": "Task",
-   "status": "New",
+   "status": "In progress",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -21984,7 +21984,7 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4579,
    "createdAt": "2026-10-30T09:37:18.454Z",
-   "updatedAt": "2026-11-30T15:01:14.451Z",
+   "updatedAt": "2026-12-07T10:07:22.912Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 16.0,
@@ -22068,7 +22068,7 @@
    "startDate": "2026-11-30",
    "dueDate": "2026-11-30",
    "estimatedHours": null,
-   "spentHours": 27.5,
+   "spentHours": 29.0,
    "percentDone": null
   },
   {
@@ -22135,7 +22135,7 @@
    "id": 4588,
    "subject": "Забезпечити гарантоване включення релевантних верифікованих документів у контекст",
    "type": "Task",
-   "status": "Pending",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -22144,11 +22144,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4584,
    "createdAt": "2026-10-30T09:37:21.401Z",
-   "updatedAt": "2026-12-05T13:52:13.447Z",
+   "updatedAt": "2026-12-07T11:47:28.942Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 8.0,
-   "spentHours": 8.0,
+   "spentHours": 9.5,
    "percentDone": 100
   },
   {
@@ -22624,18 +22624,18 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4578,
    "createdAt": "2026-10-30T09:37:31.811Z",
-   "updatedAt": "2026-11-04T14:16:11.447Z",
+   "updatedAt": "2026-12-07T12:39:06.344Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 0.0,
+   "spentHours": 3.0,
    "percentDone": null
   },
   {
    "id": 4613,
    "subject": "Реалізувати семантичне порівняння документа і фрагментів з постійною БЗ",
    "type": "Task",
-   "status": "New",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -22644,18 +22644,18 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4612,
    "createdAt": "2026-10-30T09:37:32.256Z",
-   "updatedAt": "2026-11-04T14:16:13.671Z",
+   "updatedAt": "2026-12-07T12:17:18.431Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 16.0,
-   "spentHours": 0.0,
-   "percentDone": 0
+   "spentHours": 1.5,
+   "percentDone": 100
   },
   {
    "id": 4614,
    "subject": "Реалізувати поріг подібності та статус «потенційний дублікат» з посиланням на джерело",
    "type": "Task",
-   "status": "New",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -22664,12 +22664,12 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4612,
    "createdAt": "2026-10-30T09:37:32.600Z",
-   "updatedAt": "2026-11-04T14:16:12.935Z",
+   "updatedAt": "2026-12-07T12:39:06.295Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 8.0,
-   "spentHours": 0.0,
-   "percentDone": 0
+   "spentHours": 1.5,
+   "percentDone": 100
   },
   {
    "id": 4615,
@@ -22748,14 +22748,14 @@
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 12.0,
+   "spentHours": 15.5,
    "percentDone": null
   },
   {
    "id": 4619,
    "subject": "Реалізувати автовизначення мови звернення",
    "type": "Task",
-   "status": "Pending",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -22764,18 +22764,18 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4618,
    "createdAt": "2026-10-30T09:37:34.435Z",
-   "updatedAt": "2026-12-05T13:53:25.652Z",
+   "updatedAt": "2026-12-07T11:47:30.287Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 6.0,
-   "spentHours": 2.5,
+   "spentHours": 4.5,
    "percentDone": 100
   },
   {
    "id": 4620,
    "subject": "Реалізувати крос-мовний пошук і генерацію відповіді англійською з української БЗ",
    "type": "Task",
-   "status": "Pending",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -22784,11 +22784,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4618,
    "createdAt": "2026-10-30T09:37:34.745Z",
-   "updatedAt": "2026-12-05T13:53:53.310Z",
+   "updatedAt": "2026-12-07T11:47:31.619Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 12.0,
-   "spentHours": 5.5,
+   "spentHours": 7.0,
    "percentDone": 100
   },
   {
@@ -24335,7 +24335,7 @@
    "id": 4698,
    "subject": "Провести сканування OWASP ZAP і підготувати протокол",
    "type": "Task",
-   "status": "New",
+   "status": "In progress",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Bogdan Zavialov",
@@ -24344,7 +24344,7 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4697,
    "createdAt": "2026-10-30T09:38:02.383Z",
-   "updatedAt": "2026-11-12T07:56:18.212Z",
+   "updatedAt": "2026-12-07T10:09:16.306Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": 12.0,
@@ -24364,11 +24364,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": null,
    "createdAt": "2026-10-30T09:48:53.071Z",
-   "updatedAt": "2026-12-04T16:38:20.688Z",
+   "updatedAt": "2026-12-07T12:39:06.378Z",
    "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "dueDate": "2026-12-09",
    "estimatedHours": null,
-   "spentHours": 364.5,
+   "spentHours": 418.5,
    "percentDone": null
   },
   {
@@ -25644,11 +25644,11 @@
    "project": "OBIRULIN",
    "parentId": null,
    "createdAt": "2026-11-09T11:30:16.259Z",
-   "updatedAt": "2026-12-03T18:45:28.709Z",
+   "updatedAt": "2026-12-07T13:07:24.254Z",
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 7.0,
+   "spentHours": 7.5,
    "percentDone": null
   },
   {
@@ -25895,7 +25895,7 @@
    "id": 5064,
    "subject": "Обмежити регіональні послуги veteranpro.gov.ua Києвом",
    "type": "Task",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -25904,11 +25904,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4546,
    "createdAt": "2026-11-10T20:10:25.061Z",
-   "updatedAt": "2026-12-03T19:04:38.882Z",
-   "startDate": "2026-10-27",
-   "dueDate": "2026-12-07",
+   "updatedAt": "2026-12-07T10:09:59.469Z",
+   "startDate": null,
+   "dueDate": null,
    "estimatedHours": 4.0,
-   "spentHours": 0.0,
+   "spentHours": 6.0,
    "percentDone": 0
   },
   {
@@ -27275,7 +27275,7 @@
    "id": 5173,
    "subject": "WKS - зауваження та баги",
    "type": "Bug",
-   "status": "In progress",
+   "status": "Ready for test",
    "isClosed": false,
    "priority": "Normal",
    "assignee": "Mykhailo Hurin",
@@ -27284,11 +27284,11 @@
    "project": "25_GIOC_INFO_BOT",
    "parentId": 4537,
    "createdAt": "2026-11-18T13:33:08.712Z",
-   "updatedAt": "2026-12-01T00:35:40.967Z",
+   "updatedAt": "2026-12-07T09:59:48.087Z",
    "startDate": "2026-11-26",
    "dueDate": "2026-11-26",
    "estimatedHours": null,
-   "spentHours": 0.0,
+   "spentHours": 8.0,
    "percentDone": null
   },
   {
@@ -28188,7 +28188,7 @@
    "startDate": null,
    "dueDate": null,
    "estimatedHours": null,
-   "spentHours": 2.0,
+   "spentHours": 3.0,
    "percentDone": null
   },
   {
@@ -28309,6 +28309,286 @@
    "dueDate": null,
    "estimatedHours": null,
    "spentHours": 5.0,
+   "percentDone": null
+  },
+  {
+   "id": 5315,
+   "subject": "Розробити механізм передачі обкладинок",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:28:46.277Z",
+   "updatedAt": "2026-12-07T08:32:09.525Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5316,
+   "subject": "На рівні запису додати поле \"Шифр Брайля\"",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:29:58.737Z",
+   "updatedAt": "2026-12-07T08:29:58.737Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5317,
+   "subject": "Покращити пошук по фондоутримувачу",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:31:27.909Z",
+   "updatedAt": "2026-12-07T08:31:27.909Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5318,
+   "subject": "Додати поле \"Цільове призначення\"",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:33:16.934Z",
+   "updatedAt": "2026-12-07T08:33:16.934Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5319,
+   "subject": "ТЛ: Перевести всі значення жанрів в один вигляд",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:35:02.056Z",
+   "updatedAt": "2026-12-07T08:35:02.056Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5321,
+   "subject": "Прибрати розділ про стан примірника",
+   "type": "Task",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:37:24.333Z",
+   "updatedAt": "2026-12-07T08:37:24.333Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5322,
+   "subject": "Прив’язати правила видачі до сервісних точок",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:38:47.568Z",
+   "updatedAt": "2026-12-07T08:39:22.370Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5323,
+   "subject": "Розробити модуль відвідування",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:40:23.869Z",
+   "updatedAt": "2026-12-07T08:40:23.869Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5324,
+   "subject": "Надати можливість бібліотекарю обслуговування ставити в чергу читача",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:58:33.909Z",
+   "updatedAt": "2026-12-07T08:58:33.909Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5325,
+   "subject": "На перегляді примірника не відображає інвентарний номер",
+   "type": "Task",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T08:59:35.384Z",
+   "updatedAt": "2026-12-07T08:59:35.384Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5326,
+   "subject": "Поправити недоліки перекладів та найменувань",
+   "type": "Task",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T09:01:54.638Z",
+   "updatedAt": "2026-12-07T10:16:38.607Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5327,
+   "subject": "Оновити пошук по каталогу",
+   "type": "Extra",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T09:06:38.357Z",
+   "updatedAt": "2026-12-07T09:06:38.357Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5328,
+   "subject": "Відредагувати картку читача",
+   "type": "Task",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T09:09:49.640Z",
+   "updatedAt": "2026-12-07T09:09:49.640Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
+   "percentDone": null
+  },
+  {
+   "id": 5329,
+   "subject": "Поправити недоліки перекладів та найменувань",
+   "type": "Task",
+   "status": "New",
+   "isClosed": false,
+   "priority": "Normal",
+   "assignee": "Maksym Khrystunov",
+   "author": "Anton Gorobets",
+   "version": null,
+   "project": "25_GIOC_UE_LIB",
+   "parentId": 4341,
+   "createdAt": "2026-12-07T09:12:29.156Z",
+   "updatedAt": "2026-12-07T09:12:29.156Z",
+   "startDate": null,
+   "dueDate": null,
+   "estimatedHours": null,
+   "spentHours": 0.0,
    "percentDone": null
   }
  ],
@@ -48124,6 +48404,13 @@
    "to": "In progress"
   },
   {
+   "wpId": 4540,
+   "at": "2026-12-07T09:59:46.407Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 4541,
    "at": "2026-10-30T09:37:03.343Z",
    "user": "Anton Gorobets",
@@ -48178,6 +48465,13 @@
    "user": "Mykhailo Hurin",
    "from": "To Do",
    "to": "In progress"
+  },
+  {
+   "wpId": 4542,
+   "at": "2026-12-07T09:59:46.777Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
   },
   {
    "wpId": 4543,
@@ -48318,6 +48612,13 @@
    "user": "Mykhailo Hurin",
    "from": "To Do",
    "to": "In progress"
+  },
+  {
+   "wpId": 4550,
+   "at": "2026-12-07T09:59:47.243Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
   },
   {
    "wpId": 4551,
@@ -48565,6 +48866,13 @@
    "to": "To Do"
   },
   {
+   "wpId": 4569,
+   "at": "2026-12-07T09:59:48.486Z",
+   "user": "Mykhailo Hurin",
+   "from": "To Do",
+   "to": "In progress"
+  },
+  {
    "wpId": 4570,
    "at": "2026-10-30T09:37:15.244Z",
    "user": "Anton Gorobets",
@@ -48598,6 +48906,13 @@
    "user": "Mykhailo Hurin",
    "from": "To Do",
    "to": "In progress"
+  },
+  {
+   "wpId": 4570,
+   "at": "2026-12-07T09:59:47.670Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
   },
   {
    "wpId": 4571,
@@ -48724,6 +49039,13 @@
    "user": "Anton Gorobets",
    "from": null,
    "to": "New"
+  },
+  {
+   "wpId": 4580,
+   "at": "2026-12-07T10:07:22.912Z",
+   "user": "Anton Gorobets",
+   "from": "New",
+   "to": "In progress"
   },
   {
    "wpId": 4581,
@@ -48885,6 +49207,20 @@
    "user": "Anton Herasymenko",
    "from": "Ready for test",
    "to": "Pending"
+  },
+  {
+   "wpId": 4588,
+   "at": "2026-12-07T10:25:15.936Z",
+   "user": "Bogdan Zavialov",
+   "from": "Pending",
+   "to": "In progress"
+  },
+  {
+   "wpId": 4588,
+   "at": "2026-12-07T11:47:28.348Z",
+   "user": "Bogdan Zavialov",
+   "from": "In progress",
+   "to": "Ready for test"
   },
   {
    "wpId": 4589,
@@ -49279,11 +49615,39 @@
    "to": "New"
   },
   {
+   "wpId": 4613,
+   "at": "2026-12-07T10:06:14.549Z",
+   "user": "Anton Gorobets",
+   "from": "New",
+   "to": "In progress"
+  },
+  {
+   "wpId": 4613,
+   "at": "2026-12-07T12:17:17.779Z",
+   "user": "Bogdan Zavialov",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 4614,
    "at": "2026-10-30T09:37:32.600Z",
    "user": "Anton Gorobets",
    "from": null,
    "to": "New"
+  },
+  {
+   "wpId": 4614,
+   "at": "2026-12-07T10:06:34.026Z",
+   "user": "Anton Gorobets",
+   "from": "New",
+   "to": "In progress"
+  },
+  {
+   "wpId": 4614,
+   "at": "2026-12-07T12:39:05.666Z",
+   "user": "Bogdan Zavialov",
+   "from": "In progress",
+   "to": "Ready for test"
   },
   {
    "wpId": 4615,
@@ -49349,6 +49713,20 @@
    "to": "Pending"
   },
   {
+   "wpId": 4619,
+   "at": "2026-12-07T11:04:46.419Z",
+   "user": "Bogdan Zavialov",
+   "from": "Pending",
+   "to": "In progress"
+  },
+  {
+   "wpId": 4619,
+   "at": "2026-12-07T11:47:29.672Z",
+   "user": "Bogdan Zavialov",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 4620,
    "at": "2026-10-30T09:37:34.745Z",
    "user": "Anton Gorobets",
@@ -49375,6 +49753,20 @@
    "user": "Anton Herasymenko",
    "from": "Ready for test",
    "to": "Pending"
+  },
+  {
+   "wpId": 4620,
+   "at": "2026-12-07T11:04:47.252Z",
+   "user": "Bogdan Zavialov",
+   "from": "Pending",
+   "to": "In progress"
+  },
+  {
+   "wpId": 4620,
+   "at": "2026-12-07T11:47:31.017Z",
+   "user": "Bogdan Zavialov",
+   "from": "In progress",
+   "to": "Ready for test"
   },
   {
    "wpId": 4621,
@@ -50334,6 +50726,13 @@
    "user": "Anton Gorobets",
    "from": null,
    "to": "New"
+  },
+  {
+   "wpId": 4698,
+   "at": "2026-12-07T10:09:16.306Z",
+   "user": "Anton Gorobets",
+   "from": "New",
+   "to": "In progress"
   },
   {
    "wpId": 4699,
@@ -51379,6 +51778,13 @@
    "to": "In progress"
   },
   {
+   "wpId": 5064,
+   "at": "2026-12-07T10:00:00.262Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 5065,
    "at": "2026-11-10T20:10:25.431Z",
    "user": "Anton Gorobets",
@@ -52345,6 +52751,13 @@
    "to": "In progress"
   },
   {
+   "wpId": 5173,
+   "at": "2026-12-07T09:59:48.087Z",
+   "user": "Mykhailo Hurin",
+   "from": "In progress",
+   "to": "Ready for test"
+  },
+  {
    "wpId": 5174,
    "at": "2026-11-18T19:46:12.944Z",
    "user": "Anton Gorobets",
@@ -52896,6 +53309,104 @@
    "user": "Oleksandr Bondar",
    "from": null,
    "to": "In progress"
+  },
+  {
+   "wpId": 5315,
+   "at": "2026-12-07T08:28:46.277Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5316,
+   "at": "2026-12-07T08:29:58.737Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5317,
+   "at": "2026-12-07T08:31:27.909Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5318,
+   "at": "2026-12-07T08:33:16.934Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5319,
+   "at": "2026-12-07T08:35:02.056Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5321,
+   "at": "2026-12-07T08:37:24.333Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5322,
+   "at": "2026-12-07T08:38:47.568Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5323,
+   "at": "2026-12-07T08:40:23.869Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5324,
+   "at": "2026-12-07T08:58:33.909Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5325,
+   "at": "2026-12-07T08:59:35.384Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5326,
+   "at": "2026-12-07T09:01:54.638Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5327,
+   "at": "2026-12-07T09:06:38.357Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5328,
+   "at": "2026-12-07T09:09:49.640Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
+  },
+  {
+   "wpId": 5329,
+   "at": "2026-12-07T09:12:29.156Z",
+   "user": "Anton Gorobets",
+   "from": null,
+   "to": "New"
   }
  ],
  "statusHistoryUnparsed": 21,
@@ -52922,6 +53433,123 @@
   "Subject set to ???Перевірити та доробити журнал API-викликів ЗІС (дата, тип запиту, статус)???"
  ],
  "timeEntries": [
+  {
+   "id": 2368,
+   "wpId": 4815,
+   "user": "Oleksandr Birulin",
+   "spentOn": "2026-12-07",
+   "hours": 0.5,
+   "activity": "Other",
+   "comment": null
+  },
+  {
+   "id": 2367,
+   "wpId": 5303,
+   "user": "Oleksandr Birulin",
+   "spentOn": "2026-12-07",
+   "hours": 1.0,
+   "activity": "Other",
+   "comment": null
+  },
+  {
+   "id": 2366,
+   "wpId": 4614,
+   "user": "Bogdan Zavialov",
+   "spentOn": "2026-12-07",
+   "hours": 1.5,
+   "activity": null,
+   "comment": "Вердикт «потенційний дублікат», поріг, підтвердження перед записом до БЗ, документ для адмінпанелі"
+  },
+  {
+   "id": 2365,
+   "wpId": 4613,
+   "user": "Bogdan Zavialov",
+   "spentOn": "2026-12-07",
+   "hours": 1.5,
+   "activity": null,
+   "comment": "Семантичне порівняння документа і фрагментів з постійною БЗ, API перевірки, тестові пари"
+  },
+  {
+   "id": 2364,
+   "wpId": 4620,
+   "user": "Bogdan Zavialov",
+   "spentOn": "2026-12-07",
+   "hours": 1.5,
+   "activity": null,
+   "comment": "Підписи під відповіддю мовою відповіді, зокрема після перезавантаження історії"
+  },
+  {
+   "id": 2363,
+   "wpId": 4619,
+   "user": "Bogdan Zavialov",
+   "spentOn": "2026-12-07",
+   "hours": 2.0,
+   "activity": null,
+   "comment": "Транслітерація — відповідь українською, змішані звернення — мовою більшої частини запиту; перевірка на наборі й реальних питаннях, регресійний прогін"
+  },
+  {
+   "id": 2362,
+   "wpId": 4588,
+   "user": "Bogdan Zavialov",
+   "spentOn": "2026-12-07",
+   "hours": 1.5,
+   "activity": null,
+   "comment": "Верифіковані документи у видачі запитів-переліків і в зборі відповіді з багатьох документів; перевірка на запитах QA, регресійний прогін"
+  },
+  {
+   "id": 2360,
+   "wpId": 5064,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-12-07",
+   "hours": 6.0,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2359,
+   "wpId": 5173,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-12-07",
+   "hours": 8.0,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2358,
+   "wpId": 4570,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-12-07",
+   "hours": 8.0,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2357,
+   "wpId": 4550,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-12-07",
+   "hours": 8.0,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2356,
+   "wpId": 4542,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-12-07",
+   "hours": 8.0,
+   "activity": null,
+   "comment": null
+  },
+  {
+   "id": 2355,
+   "wpId": 4540,
+   "user": "Mykhailo Hurin",
+   "spentOn": "2026-12-07",
+   "hours": 8.0,
+   "activity": null,
+   "comment": null
+  },
   {
    "id": 2340,
    "wpId": 5314,
